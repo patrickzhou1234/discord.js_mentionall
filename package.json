@@ -1,0 +1,28 @@
+{
+  "name": "discord-mention-all-selfbot",
+  "version": "1.0.0",
+  "description": "A Discord selfbot that mentions all members meeting specific criteria",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "selfbot",
+    "mention",
+    "discord.js-selfbot-v13"
+  ],
+  "author": "",
+  "license": "Unlicense",
+  "dependencies": {
+    "discord.js-selfbot-v13": "^2.14.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}
